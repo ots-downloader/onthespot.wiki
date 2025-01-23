@@ -4,14 +4,14 @@ Welcome to the official **OnTheSpot** wiki! Here you will find all the informati
 
 ## 🛠️ Quick Navigation
 
-- [**Installation**](Install.md): Learn how to properly install the project.
-- [**Basic Usage**](Usage.md): A quick guide to get started with the project.
-- [**Integrations**](Integrations.md): A list of compatible services and how to integrate them.
-- [**CLI**](CLI.md): Documentation for the Command Line Interface.
-- [**GUI**](GUI.md): Guide for the Graphical User Interface.
-- [**WebUI**](WebUI.md): Documentation for the Web User Interface.
-- [**Variables**](Variables.md): Key variables you should know.
-- [**Configuration File**](configuration file.md): Instructions to customize the configuration file.
+- [**Installation**](Install/): Learn how to properly install the project.
+- [**Basic Usage**](Usage/): A quick guide to get started with the project.
+- [**Integrations**](Integrations/): A list of compatible services and how to integrate them.
+- [**CLI**](CLI/): Documentation for the Command Line Interface.
+- [**GUI**](GUI/): Guide for the Graphical User Interface.
+- [**WebUI**](WebUI/): Documentation for the Web User Interface.
+- [**Variables**](Variables/): Key variables you should know.
+- [**Configuration File**](configuration file/): Instructions to customize the configuration file.
 
 ---
 
