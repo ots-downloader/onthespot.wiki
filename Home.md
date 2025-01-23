@@ -1,6 +1,6 @@
-# 🎉 Welcome to the [Your Project Name] Wiki 🎉
+# 🎉 Welcome to the OnTheSpot Wiki 🎉
 
-Welcome to the official **[Your Project Name]** wiki! Here you will find all the information you need to install, use, and configure this project.
+Welcome to the official **OnTheSpot** wiki! Here you will find all the information you need to install, use, and configure this project.
 
 ## 🛠️ Quick Navigation
 
