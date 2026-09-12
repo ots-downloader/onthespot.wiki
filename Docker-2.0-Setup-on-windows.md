@@ -51,8 +51,6 @@ services:
   bgutil-ytdlp-pot-provider:
     container_name: bgutil-provider
     init: true
-    ports:
-      - "4416:4416"
     image: brainicism/bgutil-ytdlp-pot-provider
     networks:
       - ots-network
